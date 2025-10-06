@@ -1,0 +1,22 @@
+{
+    "1": {
+        "status": "winner",
+        "nonce": 9888717,
+        "hash": "000000bc74f549afd4f2d65c7e1c0949375ec9151130ceaf1553b20e9b1ae11f",
+        "time_taken": 79.5571,
+        "txid": "f4b2c8a785cc7267b2e02034db3e4e5c2055c1962fabbfcb6749f43a652c4319",
+        "txid_hash": "2a48fcada8e7d0b3e9ea37ebb9486b71e1974697be0deda8275f3d612f580291"
+    },
+    "2": {
+        "status": "solved",
+        "nonce": 9888717,
+        "hash": "000000bc74f549afd4f2d65c7e1c0949375ec9151130ceaf1553b20e9b1ae11f",
+        "time_taken": 80.407
+    },
+    "3": {
+        "status": "solved",
+        "nonce": 9888717,
+        "hash": "000000bc74f549afd4f2d65c7e1c0949375ec9151130ceaf1553b20e9b1ae11f",
+        "time_taken": 81.1174
+    }
+}

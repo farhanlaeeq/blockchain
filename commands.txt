@@ -1,0 +1,15 @@
+1- create a new blockchain
+Open terminal in the designated folder and run following command:
+multichain-util create chain1
+
+2- Run the multichain daemon
+Run following command to activate the blockchain daemon:
+multichaind chain4 -daemon
+
+3- Now go to "C:\Users\farha\AppData\Roaming\MultiChain\chain4" multichain.cnfg
+and update the user password so we can access it from our code
+
+4- Replace the chain name and port (use the second port that saying "Listening for API requests on port..." in the client.py.
+
+5- now run the client.py using following command:
+python client.py
