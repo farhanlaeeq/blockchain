@@ -1,0 +1,29 @@
+Create new Coin
+# Step 1: Scrooge creates the genesis block
+create_genesis_block({
+    "coins": 100,
+    "owner": "Scrooge"
+})
+
+Transfer Coins to Nodes
+# Step 2: Scrooge issues coins to users
+tx1 = create_transaction(
+    inputs=[],
+    outputs=[("Alice", 50), ("Bob", 50)],
+    signed_by="Scrooge"
+)
+add_to_ledger(tx1)
+
+
+Transaction Flow:
+# Alice sends 20 coins to Bob
+tx2 = create_transaction(
+    inputs=[("Alice", 20)],  # coins Alice owns
+    outputs=[("Bob", 20)],
+    signed_by="Alice"
+)
+
+if verify_transaction(tx2):
+    add_to_ledger(tx2)
+else:
+    print("Invalid transaction!")
